@@ -9,8 +9,19 @@ import bbmdStore from '../assets/img/projects/bbmd_store/ui_bbmd_store.png';
 import safeMind from '../assets/img/projects/safe-mind/ui_safe-mind.png';
 import palugadaTech from '../assets/img/projects/palugadatech/ui_palugadatech.png';
 import putraInterior from '../assets/img/projects/putra_interior/ui_putra_Interior.png';
+import berlian90 from '../assets/img/projects/berlian90/ui_berlian90.png';
 
 const services = [
+  {
+    name: "Berlian 90",
+    slug: "berlian-90",
+    imageUrl: berlian90,
+    role: "Full-stack Developer",
+    deskripsi: "A comprehensive CRM and loyalty ecosystem with tiered membership, gamified 'Berlian Blast' engagement, and branch management intelligence, hosted on Hostinger.",
+    teknologi: ["Next.js", "TypeScript", "MySQL", "Tailwind CSS"],
+    github: "",
+    liveLink: "https://staging.berlian90.com/"
+  },
   {
     name: "Safe Mind",
     slug: "safe-mind",

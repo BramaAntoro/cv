@@ -23,7 +23,25 @@ import safeMindERD from '../assets/img/projects/safe-mind/erd_safe-mind.png';
 import palugadaTechUI from '../assets/img/projects/palugadatech/ui_palugadatech.png';
 import putraInteriorUI from '../assets/img/projects/putra_interior/ui_putra_Interior.png';
 
+import berlian90UI from '../assets/img/projects/berlian90/ui_berlian90.png';
+import berlian90DetailUI from '../assets/img/projects/berlian90/ui2_berlian90.png';
+import berlian90ERD from '../assets/img/projects/berlian90/erd_berlian90.png';
+
 export const projectsData = {
+  "berlian-90": {
+    name: "Berlian 90",
+    role: "Full-stack Developer",
+    image: berlian90UI,
+    uiImage: berlian90DetailUI,
+    detailImage: berlian90DetailUI,
+    erdImage: berlian90ERD,
+    tags: ["Next.js", "TypeScript", "MySQL", "Tailwind CSS"],
+    note: "Currently in staging",
+    liveLink: "https://staging.berlian90.com/",
+    problem: "Many loyalty programs suffer from 'Passive Participation' due to boring point mechanisms, lack of personal interaction, and complex manual administration at the store level.",
+    solution: "Berlian 90 is a comprehensive CRM and loyalty ecosystem featuring a tiered membership engine, gamified 'Berlian Blast' engagement, and centralized branch management intelligence.",
+    impact: "Boosts customer retention through progression-based loyalty, enables data-driven marketing with accurate behavior tracking, and improves operational efficiency by digitizing rewards and branch monitoring.",
+  },
   "putra-interior": {
     name: "Putra Interior",
     role: "Front-end Developer",
