@@ -39,7 +39,7 @@ export const projectsData = {
     note: "Currently in staging",
     liveLink: "https://staging.berlian90.com/",
     problem: "Many loyalty programs suffer from 'Passive Participation' due to boring point mechanisms, lack of personal interaction, and complex manual administration at the store level.",
-    solution: "Berlian 90 is a comprehensive CRM and loyalty ecosystem featuring a tiered membership engine, gamified 'Berlian Blast' engagement, and centralized branch management intelligence.",
+    solution: "Berlian 90 is a comprehensive CRM and loyalty ecosystem that integrates directly with POS (Point of Sale) systems, featuring a tiered membership engine, gamified 'Berlian Blast' engagement, and centralized branch management intelligence.",
     impact: "Boosts customer retention through progression-based loyalty, enables data-driven marketing with accurate behavior tracking, and improves operational efficiency by digitizing rewards and branch monitoring.",
   },
   "putra-interior": {
