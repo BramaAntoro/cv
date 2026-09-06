@@ -33,7 +33,7 @@ export const Work = () => {
       period: "Mei 2026 – Sekarang",
       logo: palugadaLogo,
       desc: "Developing website services for SMEs, conducting prospecting with prototypes via WhatsApp, and utilizing AI for social media brand awareness.",
-      tech: ["React.js", "Node.js", "Supabase", "AI Tools"],
+      tech: ["Next.js", "MySQL", "AI Tools"],
       type: "job",
     },
     {
