@@ -20,7 +20,7 @@ const services = [
     deskripsi: "A comprehensive CRM and loyalty ecosystem with tiered membership, gamified 'Berlian Blast' engagement, and branch management intelligence, hosted on Hostinger.",
     teknologi: ["Next.js", "TypeScript", "MySQL", "Tailwind CSS"],
     github: "",
-    liveLink: "https://staging.berlian90.com/"
+    liveLink: "https://berlian90.com/"
   },
   {
     name: "Safe Mind",
