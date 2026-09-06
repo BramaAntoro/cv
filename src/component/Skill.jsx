@@ -31,6 +31,11 @@ export function Skill() {
         { icon: SiTypescript, name: "TypeScript", color: "text-blue-600" },
         { icon: FaJsSquare, name: "JavaScript", color: "text-yellow-500" },
         { icon: FaPhp, name: "PHP", color: "text-indigo-500" },
+      ],
+    },
+    {
+      title: "Runtime Environment",
+      skills: [
         { icon: SiNodedotjs, name: "Node.js", color: "text-green-600" },
       ],
     },
