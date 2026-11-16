@@ -10,8 +10,19 @@ import safeMind from '../assets/img/projects/safe-mind/ui_safe-mind.png';
 import palugadaTech from '../assets/img/projects/palugadatech/ui_palugadatech.png';
 import putraInterior from '../assets/img/projects/putra_interior/ui_putra_Interior.png';
 import berlian90 from '../assets/img/projects/berlian90/ui_berlian90.png';
+import kenangin from '../assets/img/projects/kenangin/ui1_kenangin.png';
 
 const services = [
+  {
+    name: "Kenangin",
+    slug: "kenangin",
+    imageUrl: kenangin,
+    role: "Full-stack Developer",
+    deskripsi: "A web-based Digital Memory Album SaaS for collecting and sharing event photos through a QR code, with a live gallery and host dashboard.",
+    teknologi: ["Next.js", "Supabase", "TypeScript", "Tailwind CSS", "Upstash Redis", "Midtrans"],
+    github: "",
+    liveLink: "https://kenangin.biz.id"
+  },
   {
     name: "Berlian 90",
     slug: "berlian-90",

@@ -27,7 +27,21 @@ import berlian90UI from '../assets/img/projects/berlian90/ui_berlian90.png';
 import berlian90DetailUI from '../assets/img/projects/berlian90/ui2_berlian90.png';
 import berlian90ERD from '../assets/img/projects/berlian90/erd_berlian90.png';
 
+import kenanginUI from '../assets/img/projects/kenangin/ui1_kenangin.png';
+import kenanginDetailUI from '../assets/img/projects/kenangin/ui2_kenangin.png';
+
 export const projectsData = {
+  "kenangin": {
+    name: "Kenangin",
+    role: "Full-stack Developer",
+    image: kenanginUI,
+    uiImage: kenanginDetailUI,
+    tags: ["Next.js", "Supabase", "TypeScript", "Tailwind CSS", "Upstash Redis", "Midtrans"],
+    liveLink: "https://kenangin.biz.id",
+    problem: "Event organizers and hosts often lose authentic candid moments because guest photos remain scattered across personal phones, get compressed in chaotic WhatsApp groups, or go unshared due to the friction of downloading dedicated apps and creating accounts.",
+    solution: "Kenangin is a web-based Digital Memory Album SaaS that streamlines crowd-sourced event photography through a single QR Code—requiring zero app installations or guest sign-ups. It features an in-browser aesthetic filtered camera, real-time live shared gallery, automated print-ready table QR flyers, unlimited full-resolution uploads, and a centralized host dashboard with one-click ZIP export.",
+    impact: "Eliminates guest participation friction to maximize candid photo collection from every angle, centralizes all event memories into a single real-time album, and simplifies host workflows from event setup to bulk post-event media retrieval.",
+  },
   "berlian-90": {
     name: "Berlian 90",
     role: "Full-stack Developer",
