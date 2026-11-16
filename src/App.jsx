@@ -21,7 +21,7 @@ const Home = () => (
     <Header />
     <main>
       <div data-aos="fade-up">
-        <Profile />
+        <Profile /> 
       </div>
       <div data-aos="fade-up" data-aos-delay="200">
         <Project />
