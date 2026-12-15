@@ -30,7 +30,20 @@ import berlian90ERD from '../assets/img/projects/berlian90/erd_berlian90.png';
 import kenanginUI from '../assets/img/projects/kenangin/ui1_kenangin.png';
 import kenanginDetailUI from '../assets/img/projects/kenangin/ui2_kenangin.png';
 
+import percetakanUI from '../assets/img/projects/percetakan/ui1_percetakan.png';
+import percetakanDetailUI from '../assets/img/projects/percetakan/ui2_percetakan.png';
+
 export const projectsData = {
+  "percetakan": {
+    name: "Percetakan",
+    role: "Desktop App Developer",
+    image: percetakanUI,
+    uiImage: percetakanDetailUI,
+    tags: ["C#", ".NET", "Avalonia", "EF Core", "SQLite"],
+    problem: "Printing businesses need to manage cashier operations, orders, invoices, payments, receivables, and production progress across machines without relying on disconnected manual records.",
+    solution: "Percetakan is a desktop application built with C#, .NET, Avalonia, EF Core, and SQLite to centralize cashier workflows, order and invoice recording, payment processing, and receivables tracking with local data storage. It also manages production through machine-specific SPKs, work queues, progress and deadline monitoring dashboards, plus HWID-based system locking for single-device activation supported by an internal license issuance utility.",
+    impact: "Creates a more structured and traceable printing operation, from incoming orders and payments to machine-level production. The system improves visibility of receivables, work progress, and deadlines while protecting application activation through controlled device-based licensing.",
+  },
   "kenangin": {
     name: "Kenangin",
     role: "Full-stack Developer",

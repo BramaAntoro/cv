@@ -11,8 +11,18 @@ import palugadaTech from '../assets/img/projects/palugadatech/ui_palugadatech.pn
 import putraInterior from '../assets/img/projects/putra_interior/ui_putra_Interior.png';
 import berlian90 from '../assets/img/projects/berlian90/ui_berlian90.png';
 import kenangin from '../assets/img/projects/kenangin/ui1_kenangin.png';
+import percetakan from '../assets/img/projects/percetakan/ui1_percetakan.png';
 
 const services = [
+  {
+    name: "Percetakan",
+    slug: "percetakan",
+    imageUrl: percetakan,
+    role: "Desktop App Developer",
+    deskripsi: "Desktop application for printing operations, covering cashier, order, payment, receivables, machine-based production, and progress tracking.",
+    teknologi: ["C#", ".NET", "Avalonia", "EF Core", "SQLite"],
+    github: ""
+  },
   {
     name: "Kenangin",
     slug: "kenangin",
