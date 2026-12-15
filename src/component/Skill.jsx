@@ -20,8 +20,12 @@ import {
   SiTypescript,
   SiSupabase,
   SiGooglegemini,
+  SiDotnet,
+  SiSqlite,
 } from "react-icons/si";
-import { TbRelationManyToMany } from "react-icons/tb";
+import { TbBrandCSharp, TbRelationManyToMany } from "react-icons/tb";
+import avaloniaIcon from "../assets/img/skills/avaloniaui.svg";
+import entityFrameworkCoreIcon from "../assets/img/skills/entity-framework-core.svg";
 
 export function Skill() {
   const skillGroups = [
@@ -31,6 +35,7 @@ export function Skill() {
         { icon: SiTypescript, name: "TypeScript", color: "text-blue-600" },
         { icon: FaJsSquare, name: "JavaScript", color: "text-yellow-500" },
         { icon: FaPhp, name: "PHP", color: "text-indigo-500" },
+        { icon: TbBrandCSharp, name: "C#", color: "text-purple-600" },
       ],
     },
     {
@@ -48,6 +53,9 @@ export function Skill() {
         { icon: FaLaravel, name: "Laravel", color: "text-red-500" },
         { icon: SiTailwindcss, name: "Tailwind CSS", color: "text-cyan-500" },
         { icon: FaBootstrap, name: "Bootstrap", color: "text-purple-600" },
+        { icon: SiDotnet, name: ".NET", color: "text-purple-700" },
+        { icon: avaloniaIcon, name: "Avalonia", color: "text-blue-600" },
+        { icon: entityFrameworkCoreIcon, name: "EF Core", color: "text-indigo-600" },
       ],
     },
     {
@@ -56,6 +64,7 @@ export function Skill() {
         { icon: SiPostgresql, name: "PostgreSQL", color: "text-indigo-400" },
         { icon: SiMysql, name: "MySQL", color: "text-blue-600" },
         { icon: SiSupabase, name: "Supabase", color: "text-emerald-500" },
+        { icon: SiSqlite, name: "SQLite", color: "text-blue-500" },
       ],
     },
     {
@@ -110,7 +119,11 @@ export function Skill() {
                       className="flex flex-col items-center group"
                     >
                       <div className="w-12 h-12 bg-white rounded-xl shadow-sm flex items-center justify-center mb-2 group-hover:scale-110 group-hover:shadow-md transition-all duration-300">
-                        <Icon className={`text-2xl ${skill.color}`} />
+                        {typeof Icon === "string" ? (
+                          <img src={Icon} alt={`${skill.name} logo`} className="w-7 h-7" />
+                        ) : (
+                          <Icon className={`text-2xl ${skill.color}`} />
+                        )}
                       </div>
                       <span className="text-[10px] font-semibold text-gray-600 text-center uppercase tracking-tighter">
                         {skill.name}
