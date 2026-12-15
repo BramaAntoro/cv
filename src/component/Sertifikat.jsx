@@ -41,6 +41,10 @@ import sertifikatCompletionSmkDev from "../assets/img/sertifikat/smkDev/Certific
 import sertifikatWGS_PKL from "../assets/img/sertifikat/pkl/Muhammad Brama Antoro - 23104116.jpg";
 import sertifikatWGS_UJIKOM from "../assets/img/sertifikat/pkl/UJIKOM - Muhammad Brama Antoro - 23104116_page-0001.jpg";
 
+// Geeksfarm
+import sertifikatGeeksfarm from "../assets/img/sertifikat/Geeksfarm/Geeksfarm Bootcamp – NodeJS ReactJS 18th BATCH - Muhammad Brama Antoro.jpg";
+import sertifikatGeeksfarmTranscript from "../assets/img/sertifikat/Geeksfarm/Geeksfarm Bootcamp – NodeJS ReactJS 18th BATCH Transcript - Muhammad Brama Antoro.jpg";
+
 export const Sertifikat = () => {
   const scrollRef = useRef(null);
 
@@ -58,6 +62,20 @@ export const Sertifikat = () => {
       issuer: "PT Walden Global Services",
       kredesial:
         "https://drive.google.com/file/d/1oYw66_M47nWHH7UsOCFD8rekulygVwup/view?usp=drive_link",
+    },
+    {
+      img: sertifikatGeeksfarm,
+      sertifikat: "Bootcamp NodeJS & ReactJS",
+      issuer: "Geeksfarm",
+      kredesial:
+        "https://drive.google.com/file/d/1foU0c5P9Hm1hQXZeT10m4Fg1JeI3eM80/view?usp=drive_link",
+    },
+    {
+      img: sertifikatGeeksfarmTranscript,
+      sertifikat: "Bootcamp NodeJS & ReactJS Transcript",
+      issuer: "Geeksfarm",
+      kredesial:
+        "https://drive.google.com/file/d/1C3bKMSZS1ISvjY4VMRn9Bq-VPOVQPeQQ/view?usp=drive_link",
     },
     {
       img: sertifikatInnoventureUnikom,
@@ -256,6 +274,7 @@ export const Sertifikat = () => {
           </a>
         </div>
       </div>
+
     </section>
   );
 };
