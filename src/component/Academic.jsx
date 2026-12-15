@@ -14,25 +14,6 @@ export function Academic() {
                 "PKL Certificate from PT Walden Global Services."
             ],
             highlights: "Konsentrasi Keahlian / KK: 95 | PKL: 94.33"
-        },
-        {
-            school: "SMP Pasundan 01 Bandung",
-            degree: "Junior High School",
-            period: "2021 - 2024",
-            points: [
-                "Completed secondary education with strong academic standing.",
-                "Adapted to distance learning environments effectively.",
-                "Developed early interest in computer science and technology."
-            ]
-        },
-        {
-            school: "SD Kemah Indonesia",
-            degree: "Elementary School",
-            period: "2015 - 2021",
-            points: [
-                "Foundational education focusing on character building.",
-                "Active participation in basic science and literacy programs."
-            ]
         }
     ];
 
